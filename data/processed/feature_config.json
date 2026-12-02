@@ -1,0 +1,37 @@
+{
+  "skewed_counts": [
+    "prev_impounds"
+  ],
+  "numeric": [
+    "age_at_intake",
+    "intake_hour"
+  ],
+  "binary": [
+    "mixed_breed",
+    "multi_colour",
+    "has_collar"
+  ],
+  "categorical": [
+    "animal_type",
+    "impound_type",
+    "intake_subcategory",
+    "condition_group",
+    "control_hold",
+    "jurisdiction",
+    "surrender_reason",
+    "acquired_from",
+    "bite_history",
+    "size",
+    "sex",
+    "neutered",
+    "primary_breed",
+    "primary_colour",
+    "intake_month",
+    "intake_weekday"
+  ],
+  "train_years": "2017-2024",
+  "val_year": 2025,
+  "test_year": 2026,
+  "random_state": 42,
+  "download_date": "2026-12-02"
+}

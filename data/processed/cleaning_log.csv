@@ -1,0 +1,5 @@
+step,rows_after,rows_removed
+All records,44998,0
+Kept cats and dogs,38683,6315
+Removed owner-requested euthanasia,36177,2506
+Feature engineering (no rows removed),36177,0
